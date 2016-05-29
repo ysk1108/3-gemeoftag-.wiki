@@ -1,0 +1,60 @@
+Welcome to the 3-gemeoftag- wiki!
+このページは[三人で鬼ごっこgeme of tag!](https://scratch.mit.edu/projects/61434366/#player)の公式サイトです。
+
+
+
+
+
+ゲームの操作方法
+Because there are computer you can even１ person or ２ or3 people  
+cpuがいるので一人や二人でも出来ます(ぼっちの人も安心)
+日本語は下にあります
+1P is a 2P is WASD key operation in the arrow key operation , 3p will come with the mouse .
+Red is the demon . People who touched and touch will be the demon . People who run away , hide and touch the blue .
+4p is cpu.
+Boost in space When the boost appears
+Oni will know whereabouts in the sensor and touch the items that were marked of s.
+Special mode
+The same as usual and do not write anything .
+Ghost mode (in the case of input wrote the " ghost or goost " .
+Free mode ( input "free or free ") play without winning or losing .
+Degree of difficulty up than Dangerous mode " Dangerous " normal mode .
+Realistic mode ( realistic and input ) field of vision is reduced.
+１Ｐは矢印キー操作で２PはWASDキー操作で、３pはマウスについてきます。
+赤が鬼です。触れると触れた人が鬼になります。逃げる人は、青に触れると隠れます。
+４ｐはcpu
+qキーでパスコード
+
+アップデート服歴
+v2.9 大型アップデートに向け、一時仕掛けレベル、夜廃絶。効果音追加
+2
+得点追加
+24
+バグ修正
+２５
+ゴーストモード追加
+26
+バグ修正
+２６α(記念アップデート)
+鬼が動き出すときの効果音追加
+新ステージ
+記念　ありがとう！　を追加
+隠しステージ　センス、それは…を追加
+ｑキーを押し、センスと入力で遊べる。
+２７
+cpuがたまに自分からブーストを起動するように
+cpuのai強化
+バリアの時間短縮
+28
+申し訳程度の英語化
+アップデートｖ３
+新たに３つのブースト追加（そのうちひとつはアンラッキーになる予定）
+ステージを３つ追加
+隠しステージを１つ追加
+新たなモード
+英語化可能（できない可能性あり）
+ステージの仕掛け
+じっそう
+３．１
+SDアップデート!
+ステージ追加、バグ修正
