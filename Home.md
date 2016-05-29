@@ -1,7 +1,7 @@
 Welcome to the 3-gemeoftag- wiki!
 このページは[三人で鬼ごっこgeme of tag!](https://scratch.mit.edu/projects/61434366/#player)の公式サイトです。
 
-
+[提供](https://github.com/ysk1108/3-gemeoftag-/wiki/%E6%8F%90%E4%BE%9B)
 
 
 
